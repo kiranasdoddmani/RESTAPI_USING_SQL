@@ -1,0 +1,8 @@
+SHOW TABLES;
+
+CREATE TABLE Users(
+    id VARCHAR(50) PRIMARY KEY,
+    unsername VARCHAR(50) UNIQUE,
+    email VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(50) NOT NULL
+);
